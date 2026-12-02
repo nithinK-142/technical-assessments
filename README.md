@@ -1,3 +1,3 @@
-# Coding Test
+# Technical Assessments
 
-repo for storing coding tests
+repo for storing technical assessments
